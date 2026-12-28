@@ -1,0 +1,21 @@
+25 laws 2605 inequalities 2419783 equalities 498402
+25 shorter 820988 full 4213597 used 2493 rate 18918840899557
+25 verified 2419783 local inequalities and 4213597 buffer actions
+rate minus one and absent length-eight action rejected
+q=25 row 3696818 012340111122 V minus 1 accepted
+q=25 row 3696818 012340111122 V minus 2 rejected
+five malformed inputs and +1 law rejected, latter by both checkers
+2089cf2962a1e01fd29b251243c0df2c7ec59e6f8289e21e49af013e391af7cb
+q=25 exact 35043840899557/100000000000000 < 0.35043840899558 comparison floor 3522279/10000000
+26 laws 2605 inequalities 2419783 equalities 498410
+26 shorter 820988 full 4213597 used 2489 rate 18587637615661
+26 verified 2419783 local inequalities and 4213597 buffer actions
+rate minus one and absent length-eight action rejected
+21f914bba4508ccdac6a07082133f7b56cd6923479727f61210bf80cbd92af61
+q=26 exact 447889289003593/1300000000000000 < 0.34453022231046 comparison floor 1730823/5000000
+27 laws 2605 inequalities 2419783 equalities 498402
+27 shorter 820988 full 4213597 used 2465 rate 18267539504651
+27 verified 2419783 local inequalities and 4213597 buffer actions
+rate minus one and absent length-eight action rejected
+9620b0bba50e5b687434ee75892a358d9284a65896885a2f0d020ff7fff4479e
+q=27 exact 33892539504651/100000000000000 < 0.33892539504652 comparison floor 1702109/5000000
